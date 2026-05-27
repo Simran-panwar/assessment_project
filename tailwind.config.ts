@@ -2,7 +2,7 @@ import type { Config } from "tailwindcss";
 
 const config: Config = {
   future: {
-    hoverOnlyWhenSupported: true, // Turns off all 'hover:' modifiers across your app on touchscreens
+    hoverOnlyWhenSupported: true, 
   },
   content: [
     "./app/**/*.{ts,tsx}",
@@ -12,13 +12,13 @@ const config: Config = {
     extend: {
       colors: {
         brand: {
-          DEFAULT: "#99B81B", // primary olive-lime green
+          DEFAULT: "#99B81B", 
           dark: "#7E9A12",
           light: "#B8D43A",
           tint: "#F1FBCB",
         },
         teal: {
-          deep: "#0C3A4D", // dark teal used in gradients
+          deep: "#0C3A4D", 
           900: "#003A5D",
         },
         ink: "#1A1A1A",
@@ -30,7 +30,7 @@ const config: Config = {
       keyframes: {
         marquee: {
           "0%": { transform: "translateX(0%)" },
-          "100%": { transform: "translateX(-40px)" }, // Smooth subtle right-to-left slide
+          "100%": { transform: "translateX(-50%)" }, 
         },
         fadeUp: {
           "0%": { opacity: "0", transform: "translateY(24px)" },
@@ -38,8 +38,7 @@ const config: Config = {
         },
       },
       animation: {
-        // Added 'alternate' so it glides back and forth naturally on mobile viewports
-        marquee: "marquee 12s ease-in-out infinite alternate",
+        marquee: "marquee 15s linear infinite", 
         fadeUp: "fadeUp 0.7s ease forwards",
       },
     },

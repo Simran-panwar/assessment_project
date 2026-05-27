@@ -37,13 +37,9 @@ body {
   }
 
   .wave-bg {
-    background-color: #eef0f2;
-    background-image: repeating-radial-gradient(circle at 120% 50%,
-        transparent 0,
-        transparent 38px,
-        rgba(0, 0, 0, 0.04) 39px,
-        transparent 40px);
-  }
+  background-color: #eef0f2;
+  background-image: repeating-radial-gradient(circle at 120% 50%, transparent 0, transparent 38px, rgba(0, 0, 0, 0.04) 39px, transparent 40px);
+}
 }
 
 ::-webkit-scrollbar {
